@@ -1,0 +1,145 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги и Мастера</title>
+    <link rel="stylesheet" href="{% static 'main_apps/css/services.css' %}">
+</head>
+<body>
+    <div class="bg-animation"></div>
+    <div class="container glass">
+        <!-- ====== КНОПКИ ДОБАВЛЕНИЯ ====== -->
+        <div class="action-bar">
+            <a href="{% url 'service_create' %}" class="btn-add">➕ Добавить услугу</a>
+            <a href="{% url 'master_create' %}" class="btn-add">👩‍🎨 Добавить мастера</a>
+        </div>
+        <!-- ====== КОНЕЦ КНОПОК ====== -->
+
+        <h1 class="gradient-text">💄 Наши услуги</h1>
+        <div class="card-grid">
+            <!-- 1. СТРИЖКА женская -->
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/f8/0f/ea/f80fea495bd2599a495322e36e7aaf70.jpg" alt="Стрижка женская" class="card-img">
+                <div class="card-content">
+                    <h3>Стрижка женская</h3>
+                    <p>Стрижка с укладкой феном</p>
+                    <p class="price">💰 75.00 руб.</p>
+                    <p>⏱ 60 мин.</p>
+                    <div class="master-list">
+                        <strong>Мастера:</strong>
+                        Анна Иванова, Иван Смирнов
+                    </div>
+                </div>
+            </div>
+            <!-- 2. Маникюр -->
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/f2/10/71/f21071582964aecce4c00405d1f79c9d.jpg" alt="Маникюр" class="card-img">
+                <div class="card-content">
+                    <h3>Маникюр</h3>
+                    <p>Классический маникюр с покрытием</p>
+                    <p class="price">💰 105.00 руб.</p>
+                    <p>⏱ 90 мин.</p>
+                    <div class="master-list">
+                        <strong>Мастера:</strong>
+                        Ольга Петрова, Иван Смирнов
+                    </div>
+                </div>
+            </div>
+            <!-- 3. Окрашивание -->
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/6d/3c/01/6d3c01435ceeeb4330d75d7afe90aaa7.jpg" alt="Окрашивание" class="card-img">
+                <div class="card-content">
+                    <h3>Окрашивание</h3>
+                    <p>Окрашивание в один тон</p>
+                    <p class="price">💰 80.00 руб.</p>
+                    <p>⏱ 120 мин.</p>
+                    <div class="master-list">
+                        <strong>Мастера:</strong>
+                        Екатерина Сидорова, Иван Смирнов
+                    </div>
+                </div>
+            </div>
+            <!-- 4. Укладка -->
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/df/90/bd/df90bd6bdb40056371ae601707e452fe.jpg" alt="Укладка" class="card-img">
+                <div class="card-content">
+                    <h3>Укладка</h3>
+                    <p>Вечерняя укладка</p>
+                    <p class="price">💰 120.00 руб.</p>
+                    <p>⏱ 45 мин.</p>
+                    <div class="master-list">
+                        <strong>Мастера:</strong>
+                        Анна Иванова, Екатерина Сидорова, Иван Смирнов
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="gradient-text2">👩‍🎨 Наши мастера</h2>
+        <div class="card-grid">
+            <!-- 1. Анна Иванова -->
+            <div class="card">
+                <img src="https://i.pinimg.com/1200x/21/9c/0b/219c0bd0b2f87272a7f81c796b84dfc6.jpg" alt="Анна Иванова" class="card-img">
+                <div class="card-content">
+                    <h3>Анна Иванова</h3>
+                    <p><strong>Специализация:</strong> Парикмахер</p>
+                    <p>Опыт работы 5 лет, сертифицированный специалист</p>
+                    <div class="master-list">
+                        <strong>Услуги:</strong>
+                        Стрижка женская, Укладка
+                    </div>
+                </div>
+            </div>
+            <!-- 2. Ольга Петрова -->
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/d5/3c/37/d53c3744698dab3ecfaa056ed9926425.jpg" alt="Ольга Петрова" class="card-img">
+                <div class="card-content">
+                    <h3>Ольга Петрова</h3>
+                    <p><strong>Специализация:</strong> Маникюрша</p>
+                    <p>Опыт 3 года, любит работать с дизайном</p>
+                    <div class="master-list">
+                        <strong>Услуги:</strong>
+                        Маникюр
+                    </div>
+                </div>
+            </div>
+            <!-- 3. Екатерина Сидорова -->
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/90/ce/7d/90ce7de6ee79e2af6ccce083812a2544.jpg" alt="Екатерина Сидорова" class="card-img">
+                <div class="card-content">
+                    <h3>Екатерина Сидорова</h3>
+                    <p><strong>Специализация:</strong> Визажист</p>
+                    <p>Опыт 4 года, работает с праздничным макияжем</p>
+                    <div class="master-list">
+                        <strong>Услуги:</strong>
+                        Окрашивание, Укладка
+                    </div>
+                </div>
+            </div>
+            <!-- 4. Иван Смирнов -->
+            <div class="card">
+                <img src="https://i.pinimg.com/736x/14/e6/fb/14e6fba2abe277c0fd49c5836c3d0221.jpg" alt="Иван Смирнов" class="card-img">
+                <div class="card-content">
+                    <h3>Иван Смирнов</h3>
+                    <p><strong>Специализация:</strong> Универсал</p>
+                    <p>Опыт 6 лет, выполняет все виды услуг</p>
+                    <div class="master-list">
+                        <strong>Услуги:</strong>
+                        Стрижка женская, Маникюр, Окрашивание, Укладка
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-links">
+            <a href="/">Главная</a>
+            <a href="/about/">О нас</a>
+            <a href="/services/" class="active">Услуги и мастера</a>
+            <a href="/contacts/">Контакты</a>
+            <a href="/appointments/">Записи клиентов</a>
+        </div>
+    </div>
+</body>
+</html>

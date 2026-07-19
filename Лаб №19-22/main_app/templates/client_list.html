@@ -1,0 +1,43 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Клиенты</title>
+    <link rel="stylesheet" href="{% static 'main_apps/css/services.css' %}">
+</head>
+<body>
+    <div class="bg-animation"></div>
+    <div class="container glass">
+        <h1 class="gradient-text">👤 Наши клиенты</h1>
+        <div class="action-bar">
+            <a href="{% url 'client_create' %}" class="btn-add">➕ Добавить клиента</a>
+            <a href="{% url 'appointments' %}" class="btn-add">⬅ Назад к записям</a>
+        </div>
+        <div class="card-grid" style="grid-template-columns: 1fr;">
+            {% for client in clients %}
+            <div class="card" style="flex-direction: row; align-items: center; padding: 15px;">
+                <div style="flex:1;">
+                    <h3>{{ client.first_name }} {{ client.last_name }}</h3>
+                    <p>📞 {{ client.phone }}</p>
+                    <p>✉️ {{ client.email|default:"—" }}</p>
+                </div>
+                <div>
+                    <a href="{% url 'client_delete' client.id %}" class="btn-delete">🗑️</a>
+                </div>
+            </div>
+            {% empty %}
+            <p class="empty">Нет клиентов.</p>
+            {% endfor %}
+        </div>
+        <div class="nav-links">
+            <a href="/">Главная</a>
+            <a href="/about/">О нас</a>
+            <a href="/services/">Услуги и мастера</a>
+            <a href="/contacts/">Контакты</a>
+            <a href="/appointments/">Записи клиентов</a>
+        </div>
+    </div>
+</body>
+</html>

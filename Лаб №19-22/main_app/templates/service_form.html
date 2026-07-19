@@ -1,0 +1,47 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="{% static 'main_apps/css/form.css' %}">
+</head>
+<body>
+    <div class="bg-animation"></div>
+    <div class="container glass">
+        <h1 class="gradient-text">{{ title }}</h1>
+        <form method="post" class="styled-form">
+            {% csrf_token %}
+            
+            <!-- ВЫВОД НЕПОЛЕВЫХ ОШИБОК (если есть) -->
+            {% if form.non_field_errors %}
+                <div class="form-errors" style="color: #ff6b6b; background: rgba(255,0,0,0.1); padding: 12px; border-radius: 12px; margin-bottom: 15px;">
+                    {{ form.non_field_errors }}
+                </div>
+            {% endif %}
+
+            <!-- ПОЛЯ ФОРМЫ -->
+            {% for field in form %}
+                <p>
+                    {{ field.label_tag }}
+                    {{ field }}
+                    {% if field.errors %}
+                        <span style="color: #ff6b6b; font-size: 0.9rem; display: block; margin-top: 4px;">
+                            {{ field.errors|striptags }}
+                        </span>
+                    {% endif %}
+                    {% if field.help_text %}
+                        <small style="color: #aaa; font-size: 0.8rem;">{{ field.help_text }}</small>
+                    {% endif %}
+                </p>
+            {% endfor %}
+
+            <div class="btn-group">
+                <button type="submit" class="btn-submit">Сохранить</button>
+                <a href="{% url 'services' %}" class="btn-cancel">Отмена</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,76 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты салона красоты «Шарм»</title>
+    <link rel="stylesheet" href="{% static 'main_apps/css/contact.css' %}">
+</head>
+<body>
+    <div class="bg-animation"></div>
+    <div class="container glass">
+        <h1 class="gradient-text">📍 Свяжитесь с нами</h1>
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div class="contact-details">
+                        <h3>Телефон</h3>
+                        <a href="tel:+375291112233">+375 (29) 111-22-33</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">✉️</div>
+                    <div class="contact-details">
+                        <h3>Email</h3>
+                        <a href="mailto:charm@salon.by">charm@salon.by</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">🏠</div>
+                    <div class="contact-details">
+                        <h3>Адрес</h3>
+                        <p>г. Минск, ул. Притыцкого, 1</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">🕒</div>
+                    <div class="contact-details">
+                        <h3>Часы работы</h3>
+                        <p>Пн–Вс: 10:00 – 21:00</p>
+                    </div>
+                </div>
+                <div class="social-section">
+                    <h3>Мы в соцсетях</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-btn">📸 Instagram</a>
+                        <a href="#" class="social-btn">🎵 SoundCloud</a>
+                        <a href="#" class="social-btn">🎵 TikTok</a>
+                    </div>
+                </div>
+            </div>
+            <div class="map-wrapper">
+                <img class="map-img" src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600&h=400&fit=crop&crop=center" alt="Карта салона">
+                <div class="map-overlay">
+                    <p>📍 Мы здесь</p>
+                    <span>г. Минск, ул. Притыцкого, 1</span>
+                </div>
+            </div>
+        </div>
+        <div class="quick-info">
+            <div class="info-block"><span>🚗</span><p>Бесплатная парковка</p></div>
+            <div class="info-block"><span>♿</span><p>Доступно для маломобильных</p></div>
+            <div class="info-block"><span>📱</span><p>Онлайн-запись 24/7</p></div>
+        </div>
+        <div class="nav-links">
+            <a href="/">Главная</a>
+            <a href="/about/">О нас</a>
+            <a href="/services/">Услуги и мастера</a>
+            <a href="/contacts/" class="active">Контакты</a>
+            <a href="/appointments/">Записи клиентов</a>
+        </div>
+        <div class="footer-text">✨ Ждём вас в нашем уютном салоне</div>
+    </div>
+</body>
+</html>

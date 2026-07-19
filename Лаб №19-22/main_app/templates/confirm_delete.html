@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подтверждение удаления</title>
+    <link rel="stylesheet" href="{% static 'main_apps/css/confirm.css' %}">
+</head>
+<body>
+    <div class="bg-animation"></div>
+    <div class="container glass">
+        <h1 class="gradient-text">Подтверждение удаления</h1>
+        <p class="confirm-text">Вы уверены, что хотите удалить <strong>{{ object }}</strong>?<br><span style="opacity:0.6; font-size:0.9rem;">(Тип: {{ type }})</span></p>
+        <form method="post" class="confirm-form">
+            {% csrf_token %}
+            <button type="submit" class="btn-danger">🗑️ Удалить</button>
+            <a href="javascript:history.back()" class="btn-cancel">Отмена</a>
+        </form>
+    </div>
+</body>
+</html>

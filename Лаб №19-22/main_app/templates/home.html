@@ -1,0 +1,98 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Салон красоты «Шарм»</title>
+    <link rel="stylesheet" href="{% static 'main_apps/css/home.css' %}">
+</head>
+<body>
+    <div class="bg-animation"></div>
+    
+    <div class="container glass">
+        <h1 class="gradient-text">💇‍♀️ Салон красоты «Шарм»</h1>
+        <p class="subtitle">✨ Место, где рождается ваша уникальность</p>
+
+        <div class="banner-wrapper">
+            <img class="banner-img" src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1200&h=400&fit=crop&crop=center" alt="Салон красоты">
+            <div class="banner-overlay"><span>Добро пожаловать в мир стиля</span></div>
+        </div>
+
+        <div class="marquee-wrapper">
+            <marquee behavior="scroll" direction="left" scrollamount="6">
+                ✨ Акция! Скидки до 20% на все услуги до конца недели! ✨ | 💫 Новые мастера — новые образы! | 🌸 Запишись уже сегодня и получи бонус!
+            </marquee>
+        </div>
+
+        <div class="features">
+            <div class="feature-item">
+                <span class="feature-icon">💆‍♀️</span>
+                <h3>Профессиональный уход</h3>
+                <p>Используем только премиальную косметику ведущих брендов</p>
+            </div>
+            <div class="feature-item">
+                <span class="feature-icon">👩‍🎨</span>
+                <h3>Топ-мастера</h3>
+                <p>Опытные стилисты и косметологи с многолетним стажем</p>
+            </div>
+            <div class="feature-item">
+                <span class="feature-icon">🕊️</span>
+                <h3>Уютная атмосфера</h3>
+                <p>Комфорт, забота и индивидуальный подход к каждому гостю</p>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-number">5+</span>
+                <span class="stat-label">лет на рынке</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">1200+</span>
+                <span class="stat-label">довольных клиентов</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">10+</span>
+                <span class="stat-label">профессиональных мастеров</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">98%</span>
+                <span class="stat-label">положительных отзывов</span>
+            </div>
+        </div>
+
+        <div class="cta-block">
+            <a href="/appointments/" class="cta-btn">📅 Записаться онлайн</a>
+            <a href="/services/" class="cta-btn-secondary">Посмотреть услуги →</a>
+        </div>
+
+        <div class="reviews-preview">
+            <h3>💬 Что говорят наши клиенты</h3>
+            <div class="review-mini-grid">
+                <div class="review-mini">
+                    <span>«Лучший салон в городе! Обязательно приду ещё!»</span>
+                    <p>— Екатерина</p>
+                </div>
+                <div class="review-mini">
+                    <span>«Отличный сервис и приятный персонал. Рекомендую!»</span>
+                    <p>— Алексей</p>
+                </div>
+                <div class="review-mini">
+                    <span>«Спасибо за чудесный образ на свадьбу! Всё на высшем уровне.»</span>
+                    <p>— Ольга</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-links">
+            <a href="/" class="active">Главная</a>
+            <a href="/about/">О нас</a>
+            <a href="/services/">Услуги и мастера</a>
+            <a href="/contacts/">Контакты</a>
+            <a href="/appointments/">Записи клиентов</a>
+        </div>
+        <div class="footer-text">🌟 Добро пожаловать в мир ухода и стиля</div>
+    </div>
+</body>
+</html>

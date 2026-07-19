@@ -1,0 +1,54 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О салоне красоты «Шарм»</title>
+    <link rel="stylesheet" href="{% static 'main_apps/css/about.css' %}">
+</head>
+<body>
+    <div class="bg-animation"></div>
+    <div class="container glass">
+        <h1 class="gradient-text">О нашем салоне</h1>
+        <div class="about-text">
+            <p><strong>Салон красоты «Шарм»</strong> — это место, где рождается ваша уникальность. Мы создаём атмосферу уюта и профессионализма.</p>
+            <p>Наша команда — это дипломированные специалисты с опытом работы от 5 лет. Мы используем только премиальную косметику и следим за мировыми трендами, чтобы вы всегда выглядели на все 100%.</p>
+            <p>Наша миссия — подчеркнуть вашу индивидуальность, подарить хорошее настроение и зарядить уверенностью.</p>
+        </div>
+        <div class="mission-quote">
+            <span>«</span>
+            <p>Красота — это не просто внешность, это состояние души. Мы помогаем вам раскрыть свою уникальность и почувствовать себя уверенно.</p>
+            <span>»</span>
+        </div>
+        <div class="advantages">
+            <div class="advantage-item"><span class="icon">💎</span><h3>Премиум-качество</h3><p>Лучшие материалы и оборудование</p></div>
+            <div class="advantage-item"><span class="icon">👩‍🎓</span><h3>Опытные мастера</h3><p>Сертифицированные специалисты</p></div>
+            <div class="advantage-item"><span class="icon">🌸</span><h3>Индивидуальный подход</h3><p>Учитываем все пожелания</p></div>
+            <div class="advantage-item"><span class="icon">🧖‍♀️</span><h3>Уютная атмосфера</h3><p>Комфортная обстановка и забота</p></div>
+        </div>
+        <div class="stats">
+            <div class="stat-item"><span class="stat-number">5+</span><span class="stat-label">лет опыта</span></div>
+            <div class="stat-item"><span class="stat-number">1200+</span><span class="stat-label">довольных клиентов</span></div>
+            <div class="stat-item"><span class="stat-number">98%</span><span class="stat-label">положительных отзывов</span></div>
+            <div class="stat-item"><span class="stat-number">10+</span><span class="stat-label">профессиональных мастеров</span></div>
+        </div>
+        <div class="reviews">
+            <h2 class="section-title">💬 Отзывы клиентов</h2>
+            <div class="review-grid">
+                <div class="review-card"><div class="review-avatar">👩</div><div class="review-content"><p class="review-text">«Лучший салон в городе! Делала стрижку у Анны – результат превзошёл ожидания. Обязательно приду ещё!»</p><p class="review-author">— Екатерина, 28 лет</p></div></div>
+                <div class="review-card"><div class="review-avatar">🧑</div><div class="review-content"><p class="review-text">«Отличный сервис, приятный персонал. Маникюр держится уже 3 недели – идеально! Рекомендую всем.»</p><p class="review-author">— Алексей, 35 лет</p></div></div>
+                <div class="review-card"><div class="review-avatar">👩‍🦰</div><div class="review-content"><p class="review-text">«Спасибо команде «Шарм» за чудесный образ на свадьбу. Всё было на высшем уровне!»</p><p class="review-author">— Ольга, 32 года</p></div></div>
+            </div>
+        </div>
+        <div class="nav-links">
+            <a href="/">Главная</a>
+            <a href="/about/" class="active">О нас</a>
+            <a href="/services/">Услуги и мастера</a>
+            <a href="/contacts/">Контакты</a>
+            <a href="/appointments/">Записи клиентов</a>
+        </div>
+        <div class="footer-text">💖 Мы любим свою работу и делаем её с душой</div>
+    </div>
+</body>
+</html>
